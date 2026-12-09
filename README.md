@@ -113,7 +113,7 @@ docker compose down -v                  # tout arrêter ET effacer la base
 
 ## 💬 Communication
 
-L'équipe échange dans **[Discussions](https://github.com/beezzy-coach/Kinetik/discussions)** (annonces, questions techniques, entraide, idées, points hebdo, sondages). Commencez par le [message de bienvenue](https://github.com/beezzy-coach/Kinetik/discussions/52) et présentez-vous ! Les règles d'usage sont dans [CONTRIBUTING.md](CONTRIBUTING.md).
+L'équipe échange dans **[Discussions](https://github.com/beezzy-coach/Kinetik/discussions)** (annonces, questions techniques, entraide, idées, points hebdo, sondages). Commencez par le [message de bienvenue](https://github.com/beezzy-coach/Kinetik/discussions/53) et présentez-vous ! Les règles d'usage sont dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 🤝 Contribuer
 

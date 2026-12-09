@@ -72,7 +72,7 @@ Puis ouvrez une **Pull Request** vers `main` avec `Closes #<numéro de l'issue>`
 
 ## Communication
 
-L'équipe échange dans l'onglet **[Discussions](https://github.com/beezzy-coach/Kinetik/discussions)** du dépôt, en complément de vos autres outils. Commencez par lire le [message de bienvenue épinglé](https://github.com/beezzy-coach/Kinetik/discussions/52) et présentez-vous en y répondant.
+L'équipe échange dans l'onglet **[Discussions](https://github.com/beezzy-coach/Kinetik/discussions)** du dépôt, en complément de vos autres outils. Commencez par lire le [message de bienvenue épinglé](https://github.com/beezzy-coach/Kinetik/discussions/53) et présentez-vous en y répondant.
 
 | Catégorie | Pour quoi faire |
 |---|---|

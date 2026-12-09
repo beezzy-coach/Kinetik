@@ -75,4 +75,7 @@ code { background: #eef1f4; padding: 0 4px; border-radius: 4px; }
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 2.5rem; text-align: left; }
 .step-icon { font-size: 1.8rem; }
 
+.not-found { text-align: center; padding: 3rem 1rem; }
+.not-found-icon { font-size: 3rem; margin: 0; }
+
 /* TODO: À implémenter par le développeur (KIN-007) — tableau des activités en cartes sous 640 px */

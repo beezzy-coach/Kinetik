@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import ActivitiesPage from "./pages/ActivitiesPage";
 import DashboardPage from "./pages/DashboardPage";
 import HomePage from "./pages/HomePage";
+import NotFoundPage from "./pages/NotFoundPage";
 import SettingsPage from "./pages/SettingsPage";
 
 export default function App() {
@@ -15,7 +16,7 @@ export default function App() {
           <Route path="/tableau-de-bord" element={<DashboardPage />} />
           <Route path="/activites" element={<ActivitiesPage />} />
           <Route path="/reglages" element={<SettingsPage />} />
-          {/* TODO: À implémenter par le développeur (KIN-001) — page 404 (path="*") */}
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
       <footer className="footer">

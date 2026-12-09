@@ -2,7 +2,7 @@
 
 > Un **coach de forme open source** : Kinetik lit tes activités Strava et calcule chaque jour ta **forme**, ta **fatigue** et ta **fraîcheur**, puis t'alerte quand tu en fais trop, trop vite. Des règles explicites, pas de boîte noire.
 
-**Kinetik est un projet "bac à sable" open source porté par [Beezzy](https://www.beezzy.fr)** : son objectif premier est de permettre à des consultants d'ESN (juniors, en intercontrat ou en reconversion) de **monter en compétences sur un vrai projet full-stack Python / React orienté data**, ticket après ticket, avec revue de code.
+**Kinetik est un projet "bac à sable" open source porté par [Beezzy](https://www.beezzy.fr)** : son objectif premier est de permettre à des consultants d'ESN de contribuer à des projets vitrines et de **monter en compétences sur un vrai projet full-stack Python / React orienté data**, ticket après ticket, avec revue de code.
 
 Le squelette fonctionne déjà de bout en bout (base → API → calcul pandas → interface). Les fonctionnalités manquantes sont marquées dans le code par :
 

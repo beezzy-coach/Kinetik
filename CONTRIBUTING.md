@@ -70,6 +70,21 @@ Puis ouvrez une **Pull Request** vers `main` avec `Closes #<numéro de l'issue>`
 - Les commentaires portent sur le code, jamais sur la personne. Préférez les questions (« Que se passe-t-il si la liste est vide ? ») aux injonctions.
 - Relire le code des autres est aussi formateur qu'écrire le sien : n'hésitez pas à relire même si vous débutez.
 
+## Communication
+
+L'équipe échange dans l'onglet **[Discussions](https://github.com/beezzy-coach/Kinetik/discussions)** du dépôt, en complément de vos autres outils. Commencez par lire le [message de bienvenue épinglé](https://github.com/beezzy-coach/Kinetik/discussions/52) et présentez-vous en y répondant.
+
+| Catégorie | Pour quoi faire |
+|---|---|
+| 📣 Annonces | Informations importantes de l'équipe Beezzy (mainteneurs uniquement) |
+| 🙏 Questions techniques | Bloqué sur un ticket ? Posez la question ; la meilleure réponse est marquée comme solution |
+| 💬 Entraide | Pair programming, retours d'expérience, coups de main |
+| 💡 Idées | Proposer une fonctionnalité avant d'en faire un ticket |
+| 🗓️ Points hebdo | Ce qui est fait, ce qui bloque, ce qui arrive |
+| 🗳️ Sondages | Votes : choix techniques, priorités, créneaux |
+
+Règles : un sujet = une discussion ; citez le ticket concerné (`KIN-0XX`) ; un bug ou une tâche va dans les **Issues**, pas dans Discussions ; jamais de secret (`.env`, mots de passe, clés) dans un message.
+
 ## 6. Conventions de code
 
 - **Python** : typage partout (`mypy`), formaté et linté par `ruff`. Les routes restent courtes : la logique va dans `app/services/`, sans dépendance à FastAPI ni à la base.

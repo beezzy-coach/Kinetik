@@ -1,0 +1,78 @@
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --text: #1b1f24;
+  --muted: #5f6b7a;
+  --border: #e3e7ec;
+  --accent: #0f766e;
+  --ctl: #2563eb;
+  --atl: #db2777;
+  --tsb: #ca8a04;
+  --strava: #fc4c02;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+h2 { font-size: 1.1rem; margin: 0 0 0.75rem; }
+code { background: #eef1f4; padding: 0 4px; border-radius: 4px; }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.muted { color: var(--muted); }
+
+.header { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 1.5rem; background: var(--surface); border-bottom: 1px solid var(--border); }
+.logo { font-weight: 700; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+.nav-link { margin-left: 1.25rem; color: var(--muted); text-decoration: none; }
+.nav-link.active { color: var(--accent); font-weight: 600; }
+
+.footer { display: flex; justify-content: space-between; padding: 1rem 1.5rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+.powered { color: var(--strava); font-weight: 600; }
+
+.notice { background: #fff7e6; border: 1px solid #f5d28a; padding: 0.6rem 0.9rem; border-radius: 8px; margin-bottom: 1rem; }
+
+.page-title { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.segmented button { border: 1px solid var(--border); background: var(--surface); padding: 0.35rem 0.8rem; cursor: pointer; }
+.segmented button:first-child { border-radius: 6px 0 0 6px; }
+.segmented button:last-child { border-radius: 0 6px 6px 0; }
+.segmented button.active { background: var(--accent); color: white; border-color: var(--accent); }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem; margin-bottom: 1rem; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.9rem; display: flex; flex-direction: column; }
+.tile-label { color: var(--muted); font-size: 0.85rem; }
+.tile-value { font-size: 1.8rem; }
+.tile-hint { color: var(--muted); font-size: 0.75rem; }
+
+.chart svg { width: 100%; height: auto; }
+.chart .grid { stroke: var(--border); }
+.chart .axis-zero { stroke: #9aa5b1; stroke-dasharray: 4 4; }
+.chart .tick { fill: var(--muted); font-size: 11px; }
+.legend { display: flex; gap: 1.25rem; font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+.legend i { display: inline-block; width: 12px; height: 3px; vertical-align: middle; margin-right: 4px; }
+
+.alerts { list-style: none; padding: 0; margin: 0; }
+.alert { padding: 0.6rem 0.8rem; border-radius: 8px; margin-bottom: 0.5rem; }
+.alert-info { background: #eef5ff; }
+.alert-warning { background: #fff7e6; }
+.alert-danger { background: #fdecec; }
+
+.table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.table th { text-align: left; color: var(--muted); font-weight: 500; border-bottom: 1px solid var(--border); padding: 0.5rem; }
+.table td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.5rem; }
+
+.button { display: inline-block; background: var(--accent); color: white; padding: 0.6rem 1.1rem; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.button-strava { background: var(--strava); }
+.button[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
+
+.hero { text-align: center; padding-top: 2rem; }
+.hero h1 { font-size: 2.4rem; }
+.accent { color: var(--accent); }
+.lead { max-width: 620px; margin: 0 auto 1.5rem; color: var(--muted); font-size: 1.1rem; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 2.5rem; text-align: left; }
+.step-icon { font-size: 1.8rem; }
+
+/* TODO: À implémenter par le développeur (KIN-007) — tableau des activités en cartes sous 640 px */

@@ -11,7 +11,7 @@ const SERIES = [
 ] as const;
 
 /**
- * Graphique SVG fait main (pas de librairie) pour que le code reste lisible par des débutants.
+ * Graphique SVG fait main (pas de librairie) pour que le code reste simple à lire.
  * TODO: À implémenter par le développeur (KIN-015) — infobulle au survol (jour + 3 valeurs)
  * TODO: À implémenter par le développeur (KIN-015) — barres de charge quotidienne en arrière-plan
  */

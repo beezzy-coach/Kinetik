@@ -20,7 +20,7 @@ export default function App() {
       </main>
       <footer className="footer">
         {/* Exigence de la charte Strava : afficher « Powered by Strava » partout où l'on montre ses données */}
-        <span>Kinetik · projet open source Beezzy</span>
+        <span>Kinetik · projet open source</span>
         <span className="powered">Powered by Strava</span>
       </footer>
     </>

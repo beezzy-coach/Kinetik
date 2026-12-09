@@ -19,7 +19,7 @@
 
 ### Points d'attention
 
-- **Toute la logique métier de calcul vit dans `app/services/`**, sans dépendance à FastAPI ni à la base. Ça la rend testable en isolation (et lisible par des débutants).
+- **Toute la logique métier de calcul vit dans `app/services/`**, sans dépendance à FastAPI ni à la base. Ça la rend testable en isolation.
 - **Isolation des données par utilisateur** (règle R-01) : chaque requête SQL sur `activities` filtre sur `user_id = utilisateur courant`. Une revue de code doit le vérifier systématiquement.
 - Tant que l'authentification n'existe pas, `get_current_user` renvoie l'utilisatrice de démo (id 1).
 
@@ -32,7 +32,7 @@
 | **SQLAlchemy 2 + Alembic** | ORM standard de l'écosystème Python, migrations versionnées. |
 | **PostgreSQL** | Robuste, gratuit ; prêt pour du partitionnement ou TimescaleDB si les volumes grossissent. |
 | **React + Vite** | Démarrage instantané, TypeScript strict, pas de framework serveur à apprendre en plus. |
-| **Graphique SVG fait main** | Pas de dépendance ; les juniors voient comment un graphique est construit (KIN-015 l'enrichit). |
+| **Graphique SVG fait main** | Pas de dépendance ; le code montre clairement comment le graphique est construit (KIN-015 l'enrichit). |
 
 ## 3. Arborescence
 

@@ -1,6 +1,6 @@
 # Contribuer à Kinetik
 
-Bienvenue ! Ce projet est fait pour apprendre : **aucune question n'est bête**, et une PR imparfaite vaut mieux qu'une PR jamais ouverte.
+Bienvenue ! **Aucune question n'est bête**, et une PR imparfaite vaut mieux qu'une PR jamais ouverte.
 
 ## 1. Le kanban
 
@@ -66,7 +66,7 @@ Puis ouvrez une **Pull Request** vers `main` avec `Closes #<numéro de l'issue>`
 
 ## 5. Revue de code
 
-- Chaque PR doit être relue par **au moins une personne** avant d'être fusionnée — idéalement quelqu'un d'une autre ESN que la vôtre.
+- Chaque PR doit être relue par **au moins une personne** avant d'être fusionnée.
 - Les commentaires portent sur le code, jamais sur la personne. Préférez les questions (« Que se passe-t-il si la liste est vide ? ») aux injonctions.
 - Relire le code des autres est aussi formateur qu'écrire le sien : n'hésitez pas à relire même si vous débutez.
 
@@ -76,7 +76,7 @@ L'équipe échange dans l'onglet **[Discussions](https://github.com/beezzy-coach
 
 | Catégorie | Pour quoi faire |
 |---|---|
-| 📣 Annonces | Informations importantes de l'équipe Beezzy (mainteneurs uniquement) |
+| 📣 Annonces | Informations importantes de l'équipe (mainteneurs uniquement) |
 | 🙏 Questions techniques | Bloqué sur un ticket ? Posez la question ; la meilleure réponse est marquée comme solution |
 | 💬 Entraide | Pair programming, retours d'expérience, coups de main |
 | 💡 Idées | Proposer une fonctionnalité avant d'en faire un ticket |

@@ -6,14 +6,11 @@ Des millions de sportifs amateurs enregistrent leurs séances sur Strava. Ils on
 
 Les outils qui y répondent sont souvent payants, complexes, ou opaques (« score de forme » sans explication). Kinetik propose un tableau de bord **simple, gratuit et transparent** : chaque indicateur repose sur une formule publique et chaque alerte cite la règle qui l'a déclenchée.
 
-Kinetik est aussi un **projet d'apprentissage** : il sert de terrain d'entraînement à des consultants d'ESN (dans le cadre du programme Beezzy) pour pratiquer Python, la data, les API tierces et React sur un produit crédible.
-
 ### Objectifs
 
 - Calculer chaque jour, pour un athlète, sa **charge**, sa **forme**, sa **fatigue** et sa **fraîcheur**.
 - **Alerter** sur les situations à risque (progression trop rapide, fatigue accumulée).
 - Rester **conforme** à l'accord d'utilisation de l'API Strava (voir [docs/STRAVA.md](docs/STRAVA.md)).
-- Offrir un backlog progressif pour faire monter en compétences des développeurs de tous niveaux.
 
 ## 2. Personas
 
@@ -22,7 +19,7 @@ Kinetik est aussi un **projet d'apprentissage** : il sert de terrain d'entraîne
 | **Camille, 34 ans, coureuse** | Prépare un semi-marathon, 4 séances par semaine, montre cardio | Savoir si elle peut augmenter son volume sans se blesser |
 | **Karim, 46 ans, cycliste du dimanche** | Vélotaf en semaine, grosses sorties le week-end | Comprendre pourquoi il est « cuit » le lundi |
 | **Léa, 27 ans, triathlète débutante** | Course, vélo, natation (sans cardio dans l'eau) | Une vue unique de sa charge, tous sports confondus |
-| **Consultant contributeur** | Développeur junior à confirmé, en intercontrat | Un ticket clair, un environnement qui démarre en une commande, une revue de code bienveillante |
+| **Contributeur** | Développeur, du débutant au confirmé | Un ticket clair, un environnement qui démarre en une commande, une revue de code bienveillante |
 
 ## 3. Périmètre
 

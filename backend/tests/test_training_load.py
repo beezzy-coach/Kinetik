@@ -73,7 +73,6 @@ def test_activity_without_heartrate_has_estimated_load():
     assert activity_load(run(1, hr=None), PROFILE) > 0
 
 
-@pytest.mark.skip(reason="KIN-003 : colonne tsb, à implémenter")
 def test_tsb_is_yesterday_ctl_minus_yesterday_atl():
     fitness = fitness_series(daily_loads([run(d) for d in range(1, 8)], PROFILE))
     assert fitness["tsb"].iloc[0] == 0

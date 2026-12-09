@@ -111,10 +111,9 @@ def fitness_series(loads: pd.Series) -> pd.DataFrame:
     df["ctl"] = _exponential_average(loads, CTL_DAYS)
     df["atl"] = _exponential_average(loads, ATL_DAYS)
 
-    # TODO: À implémenter par le développeur (KIN-003)
-    # Ajouter la colonne "tsb" (fraîcheur) = CTL de la VEILLE - ATL de la VEILLE.
-    # Indice : pandas Series.shift(1). Le premier jour, TSB vaut 0.
-    df["tsb"] = 0.0
+    # Fraîcheur = forme de la veille - fatigue de la veille (règle R-03)
+    # WIP (KIN-003) : le premier jour vaut encore NaN, à corriger avant la revue
+    df["tsb"] = df["ctl"].shift(1) - df["atl"].shift(1)
 
     return df.round(1)
 

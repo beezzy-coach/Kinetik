@@ -1,11 +1,11 @@
 ---
 name: User Story
 about: Nouvelle fonctionnalité, au format du BACKLOG
-title: "KIN-0XX : "
+title: "🟢 KIN-0XX : "
 labels: ""
 ---
 
-**Niveau :** 🟢 débutant / 🟡 intermédiaire / 🔴 avancé
+**Niveau :** pastille du titre, 🟢 débutant / 🟡 intermédiaire / 🔴 avancé (changez-la si besoin)
 **Dépend de :** — · **Spécifications :** F-xx
 
 **User Story**

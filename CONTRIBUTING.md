@@ -18,7 +18,7 @@ Le ticket avance tout seul vers **Terminé** quand la PR qui contient `Closes #<
 
 ## 2. Choisir un ticket
 
-1. Dans la colonne **À faire**, prenez un ticket de votre niveau : `good first issue` 🟢, puis `niveau: intermédiaire` 🟡, puis `niveau: avancé` 🔴.
+1. Dans la colonne **À faire**, prenez un ticket de votre niveau, indiqué par la pastille au début du titre : 🟢 débutant, puis 🟡 intermédiaire, puis 🔴 avancé.
 2. Commentez l'issue (« Je prends ! ») pour qu'on vous l'assigne, et déplacez la carte dans **En cours**.
 3. Un ticket **En cours** sans activité depuis 5 jours ouvrés peut être réattribué (on prévient d'abord en commentaire).
 4. Cherchez le code concerné : `grep -rn "KIN-0XX" .` vous montre où intervenir.
@@ -103,6 +103,10 @@ Règles : un sujet = une discussion ; citez le ticket concerné (`KIN-0XX`) ; un
 - Noms de variables et de fonctions **en anglais**, commentaires, docs et interface **en français**.
 - Les montants, seuils et coefficients métier sont des **constantes nommées**, documentées dans la page [Cahier des charges](https://github.com/beezzy-coach/Kinetik/wiki/Cahier-des-charges) du wiki.
 
-## Labels
+## Étiquettes
 
-`good first issue` · `niveau: débutant` · `niveau: intermédiaire` · `niveau: avancé` · `backend` · `frontend` · `data` · `base de données` · `strava` · `sécurité` · `performance` · `accessibilité` · `tests` · `devops` · `documentation` · `bug`
+Les étiquettes indiquent uniquement les **compétences** mobilisées par un ticket (un ticket peut en avoir plusieurs) :
+
+`frontend` · `backend` · `mobile` · `base de données` · `api & intégration` · `data` · `ia` · `devops` · `cloud` · `cybersécurité` · `tests & qualité` · `ux/ui` · `architecture` · `analyse fonctionnelle` · `gestion de projet` · `documentation`
+
+Le **niveau** est donné par la pastille au début du titre : 🟢 débutant · 🟡 intermédiaire · 🔴 avancé.

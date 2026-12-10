@@ -2,7 +2,7 @@
 name: Bug
 about: Quelque chose ne fonctionne pas comme prévu
 title: "[bug] "
-labels: bug
+labels: ""
 ---
 
 **Ce qui se passe**

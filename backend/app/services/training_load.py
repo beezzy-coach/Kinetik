@@ -1,6 +1,6 @@
 """Calcul de la charge d'entraînement et du modèle forme / fatigue.
 
-Vocabulaire (voir SPECIFICATIONS.md §7) :
+Vocabulaire (voir le wiki, page Cahier des charges §7) :
 - **Charge** d'une séance : un nombre sans unité qui résume « combien la séance a coûté ».
   Ici on utilise le TRIMP de Banister quand la fréquence cardiaque est connue.
 - **CTL** (Chronic Training Load, « forme de fond ») : moyenne exponentielle des charges sur 42 jours.
@@ -11,7 +11,7 @@ Ce module ne dépend NI de FastAPI NI de la base de données : il prend des obje
 et renvoie des DataFrame pandas. C'est ce qui le rend facile à tester (tests/test_training_load.py).
 
 ⚠️ Conformité Strava : ces calculs sont des règles explicites, pas de l'IA / du machine learning.
-Les données Strava ne doivent JAMAIS servir à entraîner un modèle (voir docs/STRAVA.md).
+Les données Strava ne doivent JAMAIS servir à entraîner un modèle (voir la page wiki « API Strava »).
 """
 
 from __future__ import annotations

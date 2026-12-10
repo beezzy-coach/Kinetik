@@ -10,7 +10,7 @@ Le squelette fonctionne déjà de bout en bout (base → API → calcul pandas �
 # TODO: À implémenter par le développeur (KIN-0XX)
 ```
 
-… et chaque `KIN-0XX` correspond à une User Story détaillée dans [BACKLOG.md](BACKLOG.md) et à une **issue GitHub** suivie sur le **kanban du projet**.
+… et chaque `KIN-0XX` correspond à une User Story détaillée dans le [backlog du wiki](https://github.com/beezzy-coach/Kinetik/wiki/Backlog) et à une **issue GitHub** suivie sur le **kanban du projet**.
 
 > 💡 **Pas besoin de compte Strava pour commencer.** L'API sert ~6 mois d'activités **factices** générées par le seed. Seuls les tickets d'intégration Strava (KIN-012, KIN-013, KIN-020) demandent de créer sa propre application Strava.
 
@@ -85,31 +85,20 @@ docker compose down -v                  # tout arrêter ET effacer la base
 
 ## 📚 Documentation
 
-| Document | Contenu |
-|---|---|
-| [SPECIFICATIONS.md](SPECIFICATIONS.md) | Cahier des charges fonctionnel : personas, règles métier, périmètre, glossaire |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture technique, modèle de données, API, algorithme de charge |
-| [WIREFRAMES.md](WIREFRAMES.md) | Maquettes texte des écrans principaux et arbre de composants |
-| [BACKLOG.md](BACKLOG.md) | User Stories classées par difficulté |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Comment prendre un ticket, conventions Git, revue de code, kanban |
-| [docs/STRAVA.md](docs/STRAVA.md) | ⚠️ Règles d'utilisation de l'API Strava à respecter — **à lire avant KIN-012** |
+Toute la documentation du projet vit dans le **[wiki](https://github.com/beezzy-coach/Kinetik/wiki)**. Chaque membre de l'équipe peut la compléter et la corriger directement, sans passer par une Pull Request (règles dans [CONTRIBUTING.md](CONTRIBUTING.md#documentation-wiki)).
 
-## ✅ Ce qui est déjà fait / 🚧 ce qui reste à faire
-
-| Fonctionnalité | État |
+| Page du wiki | Contenu |
 |---|---|
-| Docker Compose (PostgreSQL, API, front, Adminer) | ✅ |
-| `GET /health` avec vérification de la base | ✅ |
-| Modèles `User`, `Activity`, `StravaToken` + migration Alembic + seed factice | ✅ |
-| Calcul de charge (TRIMP de Banister), forme (CTL) et fatigue (ATL) avec pandas | ✅ |
-| `GET /api/activities`, `GET /api/fitness` + alerte « progression trop rapide » | ✅ |
-| Pages Accueil, Tableau de bord (graphique SVG), Activités, Réglages | ✅ (partielles) |
-| Fraîcheur (TSB), charge sans cardio, alertes fatigue | 🚧 KIN-003, KIN-008, KIN-009 |
-| Authentification (inscription, connexion, JWT) | 🚧 KIN-010, KIN-011 |
-| Connexion Strava (OAuth) et synchronisation des activités | 🚧 KIN-012, KIN-013, KIN-020 |
-| Bilan hebdomadaire, profil physiologique, semaine conseillée | 🚧 KIN-014, KIN-016, KIN-021 |
-| Sécurité des jetons et suppression des données | 🚧 KIN-019 |
-| CI GitHub Actions | 🚧 KIN-022 |
+| [Cahier des charges](https://github.com/beezzy-coach/Kinetik/wiki/Cahier-des-charges) | Personas, règles métier, périmètre, glossaire |
+| [Architecture technique](https://github.com/beezzy-coach/Kinetik/wiki/Architecture) | Modèle de données, API, arborescence, configuration |
+| [Maquettes](https://github.com/beezzy-coach/Kinetik/wiki/Maquettes) | Maquettes texte des écrans et arbre de composants |
+| [Backlog](https://github.com/beezzy-coach/Kinetik/wiki/Backlog) | User Stories classées par difficulté |
+| [Utiliser l'API Strava](https://github.com/beezzy-coach/Kinetik/wiki/API-Strava) | ⚠️ Règles d'utilisation de l'API Strava — **à lire avant tout ticket Strava** |
+| [Contribuer](CONTRIBUTING.md) | Prendre un ticket, workflow Git, revue de code, documentation |
+
+## ✅ Avancement
+
+L'état des fonctionnalités (fait / à faire) est tenu à jour sur la [page d'accueil du wiki](https://github.com/beezzy-coach/Kinetik/wiki), et le détail ticket par ticket dans les [issues](https://github.com/beezzy-coach/Kinetik/issues).
 
 ## 💬 Communication
 

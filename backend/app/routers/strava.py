@@ -1,6 +1,6 @@
 """Connexion à Strava (OAuth 2) et import des activités.
 
-Lire docs/STRAVA.md AVANT de toucher à ce fichier : l'accord d'utilisation de l'API Strava
+Lire la page wiki « API Strava » (https://github.com/beezzy-coach/Kinetik/wiki/API-Strava) AVANT de toucher à ce fichier : l'accord d'utilisation de l'API Strava
 impose des règles strictes (affichage réservé à l'athlète, pas d'IA, marque « Powered by Strava »).
 """
 

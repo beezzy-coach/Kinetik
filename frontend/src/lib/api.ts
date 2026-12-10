@@ -3,6 +3,9 @@ import { mockActivities, mockFitness } from "./mockData";
 
 const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:8000";
 
+/** Version de démonstration en ligne (GitHub Pages) : pas d'API, uniquement des données factices. */
+export const DEMO = import.meta.env.VITE_DEMO === "true";
+
 export interface ApiResult<T> {
   data: T;
   /** true si l'API n'a pas répondu et que l'on affiche des données factices */
@@ -10,6 +13,7 @@ export interface ApiResult<T> {
 }
 
 async function get<T>(path: string): Promise<T> {
+  if (DEMO) throw new Error("Version de démonstration : pas d'API");
   // TODO: À implémenter par le développeur (KIN-011) — ajouter le header Authorization: Bearer <jwt>
   const res = await fetch(`${API_URL}${path}`);
   if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);

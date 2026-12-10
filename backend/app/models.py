@@ -1,4 +1,4 @@
-"""Modèle de données (voir ARCHITECTURE.md §4)."""
+"""Modèle de données (voir le wiki, page Architecture §4 : https://github.com/beezzy-coach/Kinetik/wiki/Architecture)."""
 
 from __future__ import annotations
 

@@ -22,7 +22,7 @@ Le ticket avance tout seul vers **Terminé** quand la PR qui contient `Closes #<
 2. Commentez l'issue (« Je prends ! ») pour qu'on vous l'assigne, et déplacez la carte dans **En cours**.
 3. Un ticket **En cours** sans activité depuis 5 jours ouvrés peut être réattribué (on prévient d'abord en commentaire).
 4. Cherchez le code concerné : `grep -rn "KIN-0XX" .` vous montre où intervenir.
-5. Ticket Strava (KIN-012, 013, 019, 020) ? Lisez d'abord [docs/STRAVA.md](docs/STRAVA.md).
+5. Ticket Strava (KIN-012, 013, 019, 020) ? Lisez d'abord [Utiliser l'API Strava (wiki)](https://github.com/beezzy-coach/Kinetik/wiki/API-Strava).
 
 ## 3. Workflow Git
 
@@ -47,7 +47,7 @@ Puis ouvrez une **Pull Request** vers `main` avec `Closes #<numéro de l'issue>`
 |---|---|
 | `feat` | nouvelle fonctionnalité |
 | `fix` | correction de bug |
-| `docs` | documentation uniquement |
+| `docs` | README ou CONTRIBUTING uniquement (le reste de la doc est dans le wiki) |
 | `test` | ajout / modification de tests |
 | `refactor` | réécriture sans changement de comportement |
 | `chore` | outillage, dépendances, config |
@@ -62,13 +62,24 @@ Puis ouvrez une **Pull Request** vers `main` avec `Closes #<numéro de l'issue>`
 - [ ] Toute requête sur des données d'activité filtre bien sur l'utilisateur courant (règle R-01)
 - [ ] Aucune donnée Strava n'est envoyée à un service d'IA (règle R-02)
 - [ ] Pas de `print` oublié, pas de secret commité (`.env`, Client Secret Strava)
-- [ ] J'ai mis à jour la doc (README, ARCHITECTURE…) si nécessaire
+- [ ] J'ai mis à jour la page du [wiki](https://github.com/beezzy-coach/Kinetik/wiki) concernée si mon ticket change une règle, une route ou un écran
 
 ## 5. Revue de code
 
 - Chaque PR doit être relue par **au moins une personne** avant d'être fusionnée.
 - Les commentaires portent sur le code, jamais sur la personne. Préférez les questions (« Que se passe-t-il si la liste est vide ? ») aux injonctions.
 - Relire le code des autres est aussi formateur qu'écrire le sien : n'hésitez pas à relire même si vous débutez.
+
+## Documentation (wiki)
+
+La documentation du projet (cahier des charges, architecture, maquettes, backlog, guides…) vit dans le **[wiki](https://github.com/beezzy-coach/Kinetik/wiki)**, pas dans des fichiers `.md` du dépôt. Elle se met à jour **indépendamment du code** : pas besoin de branche ni de Pull Request.
+
+- **Modifiez directement** : bouton **Edit** en haut de la page, ou **New Page** pour en créer une.
+- **Message de modification obligatoire** (champ *Edit message* en bas de l'éditeur) : dites ce qui change et citez le ticket s'il y en a un. Ex. : `Architecture : ajoute la route GET /api/... (KIN-0XX)`.
+- **Une page = un sujet.** Avant de créer une page, vérifiez qu'elle n'existe pas déjà ; ajoutez toute nouvelle page dans le menu latéral (page `_Sidebar`).
+- **Ne supprimez pas** une page ou une section entière sans l'avoir proposé dans **Discussions**.
+- **Erreur ?** Chaque page garde son historique (lien *… revisions* sous le titre) : on peut comparer les versions et revenir en arrière.
+- Seuls `README.md` et `CONTRIBUTING.md` restent dans le dépôt ; ils se modifient par Pull Request comme le code.
 
 ## Communication
 
@@ -90,7 +101,7 @@ Règles : un sujet = une discussion ; citez le ticket concerné (`KIN-0XX`) ; un
 - **Python** : typage partout (`mypy`), formaté et linté par `ruff`. Les routes restent courtes : la logique va dans `app/services/`, sans dépendance à FastAPI ni à la base.
 - **TypeScript strict** côté front. Évitez `any` ; si vous ne pouvez pas faire autrement, expliquez pourquoi en commentaire.
 - Noms de variables et de fonctions **en anglais**, commentaires, docs et interface **en français**.
-- Les montants, seuils et coefficients métier sont des **constantes nommées**, documentées dans SPECIFICATIONS.md.
+- Les montants, seuils et coefficients métier sont des **constantes nommées**, documentées dans la page [Cahier des charges](https://github.com/beezzy-coach/Kinetik/wiki/Cahier-des-charges) du wiki.
 
 ## Labels
 

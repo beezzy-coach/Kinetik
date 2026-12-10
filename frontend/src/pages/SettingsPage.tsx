@@ -17,7 +17,7 @@ export default function SettingsPage() {
         <h2>Strava</h2>
         {status?.mock && (
           <p className="muted">
-            Mode démo : l'API sert des activités factices. Voir <code>docs/STRAVA.md</code> pour brancher ta propre appli Strava.
+            Mode démo : l'API sert des activités factices. Voir la page « API Strava » du wiki pour brancher ta propre appli Strava.
           </p>
         )}
         {/* TODO: À implémenter par le développeur (KIN-012) — utiliser le bouton officiel « Connect with Strava » */}

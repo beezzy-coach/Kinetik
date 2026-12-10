@@ -1,6 +1,6 @@
 """Moteur de règles : transforme la courbe forme / fatigue en alertes lisibles.
 
-Les seuils sont volontairement explicites et documentés (SPECIFICATIONS.md §5) :
+Les seuils sont volontairement explicites et documentés (wiki, page Cahier des charges §5) :
 pas de « boîte noire », l'utilisateur doit pouvoir comprendre pourquoi une alerte s'affiche.
 """
 

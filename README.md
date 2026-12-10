@@ -90,7 +90,7 @@ docker compose down -v                  # tout arrêter ET effacer la base
 | [SPECIFICATIONS.md](SPECIFICATIONS.md) | Cahier des charges fonctionnel : personas, règles métier, périmètre, glossaire |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture technique, modèle de données, API, algorithme de charge |
 | [WIREFRAMES.md](WIREFRAMES.md) | Maquettes texte des écrans principaux et arbre de composants |
-| [BACKLOG.md](BACKLOG.md) | User Stories classées par difficulté, avec estimation |
+| [BACKLOG.md](BACKLOG.md) | User Stories classées par difficulté |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Comment prendre un ticket, conventions Git, revue de code, kanban |
 | [docs/STRAVA.md](docs/STRAVA.md) | ⚠️ Règles d'utilisation de l'API Strava à respecter — **à lire avant KIN-012** |
 

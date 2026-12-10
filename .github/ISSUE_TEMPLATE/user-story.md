@@ -5,7 +5,7 @@ title: "KIN-0XX : "
 labels: ""
 ---
 
-**Niveau :** 🟢 débutant / 🟡 intermédiaire / 🔴 avancé · **Estimation :** N j
+**Niveau :** 🟢 débutant / 🟡 intermédiaire / 🔴 avancé
 **Dépend de :** — · **Spécifications :** F-xx
 
 **User Story**

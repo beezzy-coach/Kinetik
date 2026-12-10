@@ -94,4 +94,4 @@ Règles : un sujet = une discussion ; citez le ticket concerné (`KIN-0XX`) ; un
 
 ## Labels
 
-`good first issue` · `niveau: débutant` · `niveau: intermédiaire` · `niveau: avancé` · `backend` · `frontend` · `data` · `base de données` · `strava` · `sécurité` · `performance` · `accessibilité` · `tests` · `devops` · `documentation` · `estimation: Nj` · `bug`
+`good first issue` · `niveau: débutant` · `niveau: intermédiaire` · `niveau: avancé` · `backend` · `frontend` · `data` · `base de données` · `strava` · `sécurité` · `performance` · `accessibilité` · `tests` · `devops` · `documentation` · `bug`

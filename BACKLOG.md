@@ -3,13 +3,11 @@
 > Chaque ticket existe aussi en **issue GitHub** et sur le **kanban** du projet (onglet *Projects* du dépôt).
 > Dans le code, `grep -rn "KIN-0XX" .` montre les endroits où intervenir.
 
-| Niveau | Pour qui | Tickets | Total |
-|---|---|---|---|
-| 🟢 Débutant (good first issue) | Premiers pas : une seule couche, peu de fichiers | KIN-001, KIN-002, KIN-003, KIN-004, KIN-006, KIN-007 | 7 j |
-| 🟡 Intermédiaire | Une fonctionnalité complète, souvent front + back | KIN-005, KIN-008, KIN-009, KIN-010, KIN-011, KIN-012, KIN-013, KIN-014, KIN-015, KIN-016 | 30 j |
-| 🔴 Avancé | Performance, sécurité, intégrations, DevOps | KIN-017, KIN-018, KIN-019, KIN-020, KIN-021, KIN-022 | 22 j |
-
-**Total estimé : 59 jours-développeur.**
+| Niveau | Pour qui | Tickets |
+|---|---|---|
+| 🟢 Débutant (good first issue) | Premiers pas : une seule couche, peu de fichiers | KIN-001, KIN-002, KIN-003, KIN-004, KIN-006, KIN-007 |
+| 🟡 Intermédiaire | Une fonctionnalité complète, souvent front + back | KIN-005, KIN-008, KIN-009, KIN-010, KIN-011, KIN-012, KIN-013, KIN-014, KIN-015, KIN-016 |
+| 🔴 Avancé | Performance, sécurité, intégrations, DevOps | KIN-017, KIN-018, KIN-019, KIN-020, KIN-021, KIN-022 |
 
 **Ordre conseillé :** KIN-003 → KIN-009 → KIN-010 → KIN-011 → KIN-012 → KIN-013 → KIN-019. Le reste peut se faire en parallèle.
 
@@ -30,7 +28,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-001] Créer une page 404 personnalisée
 
-**Labels :** `good first issue` `niveau: débutant` `frontend` `estimation: 1j`
+**Labels :** `good first issue` `niveau: débutant` `frontend`
 
 **User Story**
 > En tant que **visiteur**, je veux voir une page claire quand je me trompe d'URL, afin de retrouver facilement mon chemin.
@@ -48,7 +46,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-002] Afficher l'allure ou la vitesse selon le sport
 
-**Labels :** `good first issue` `niveau: débutant` `frontend` `estimation: 1j`
+**Labels :** `good first issue` `niveau: débutant` `frontend`
 
 **User Story**
 > En tant que **sportif**, je veux voir mon allure dans l'unité de mon sport, afin de comparer mes séances d'un coup d'œil.
@@ -67,7 +65,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-003] Calculer la fraîcheur (TSB)
 
-**Labels :** `good first issue` `niveau: débutant` `backend` `data` `estimation: 1j`
+**Labels :** `good first issue` `niveau: débutant` `backend` `data`
 **Spécifications :** R-03, F-21
 
 **User Story**
@@ -86,7 +84,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-004] API — Détail d'une activité
 
-**Labels :** `good first issue` `niveau: débutant` `backend` `estimation: 1j`
+**Labels :** `good first issue` `niveau: débutant` `backend`
 **Spécifications :** R-01
 
 **User Story**
@@ -104,7 +102,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-006] Lien « Pourquoi ? » sur chaque alerte
 
-**Labels :** `good first issue` `niveau: débutant` `frontend` `documentation` `estimation: 1j`
+**Labels :** `good first issue` `niveau: débutant` `frontend` `documentation`
 **Spécifications :** F-23
 
 **User Story**
@@ -123,7 +121,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-007] Rendre l'interface responsive (menu burger, cartes)
 
-**Labels :** `good first issue` `niveau: débutant` `frontend` `accessibilité` `estimation: 2j`
+**Labels :** `good first issue` `niveau: débutant` `frontend` `accessibilité`
 
 **User Story**
 > En tant que **sportif sur mobile**, je veux utiliser Kinetik sur mon téléphone, afin de consulter ma forme après une séance.
@@ -143,7 +141,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-005] Filtrer et paginer les activités
 
-**Labels :** `niveau: intermédiaire` `backend` `frontend` `estimation: 3j`
+**Labels :** `niveau: intermédiaire` `backend` `frontend`
 
 **User Story**
 > En tant que **sportif**, je veux filtrer mes activités par sport et par période, afin de retrouver une séance rapidement.
@@ -162,7 +160,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-008] Estimer la charge des séances sans cardio
 
-**Labels :** `niveau: intermédiaire` `backend` `data` `estimation: 2j`
+**Labels :** `niveau: intermédiaire` `backend` `data`
 **Spécifications :** R-07, F-20
 
 **User Story**
@@ -180,7 +178,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-009] Alertes de fatigue et d'inactivité
 
-**Labels :** `niveau: intermédiaire` `backend` `data` `estimation: 2j`
+**Labels :** `niveau: intermédiaire` `backend` `data`
 **Dépend de :** KIN-003 · **Spécifications :** R-05, R-06
 
 **User Story**
@@ -198,7 +196,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-010] API — Inscription et connexion (bcrypt + JWT)
 
-**Labels :** `niveau: intermédiaire` `backend` `sécurité` `estimation: 4j`
+**Labels :** `niveau: intermédiaire` `backend` `sécurité`
 **Spécifications :** F-01, F-02
 
 **User Story**
@@ -221,7 +219,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-011] Frontend — Connexion, session et routes protégées
 
-**Labels :** `niveau: intermédiaire` `frontend` `sécurité` `estimation: 3j`
+**Labels :** `niveau: intermédiaire` `frontend` `sécurité`
 **Dépend de :** KIN-010 · **Spécifications :** F-01, F-02
 
 **User Story**
@@ -240,7 +238,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-012] Connecter un compte Strava (OAuth 2)
 
-**Labels :** `niveau: intermédiaire` `backend` `frontend` `strava` `sécurité` `estimation: 4j`
+**Labels :** `niveau: intermédiaire` `backend` `frontend` `strava` `sécurité`
 **Dépend de :** KIN-010 · **Spécifications :** F-10, R-09
 
 **User Story**
@@ -261,7 +259,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-013] Synchroniser les activités Strava
 
-**Labels :** `niveau: intermédiaire` `backend` `strava` `data` `estimation: 4j`
+**Labels :** `niveau: intermédiaire` `backend` `strava` `data`
 **Dépend de :** KIN-012 · **Spécifications :** F-11, F-12
 
 **User Story**
@@ -282,7 +280,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-014] Bilan hebdomadaire (API + graphique en barres)
 
-**Labels :** `niveau: intermédiaire` `backend` `frontend` `data` `estimation: 3j`
+**Labels :** `niveau: intermédiaire` `backend` `frontend` `data`
 **Spécifications :** F-24
 
 **User Story**
@@ -300,7 +298,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-015] Graphique de forme : infobulle et barres de charge
 
-**Labels :** `niveau: intermédiaire` `frontend` `data` `accessibilité` `estimation: 2j`
+**Labels :** `niveau: intermédiaire` `frontend` `data` `accessibilité`
 
 **User Story**
 > En tant que **sportif**, je veux lire la valeur exacte d'un jour sur la courbe, afin de comprendre l'effet d'une séance.
@@ -317,7 +315,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-016] Profil physiologique et recalcul des charges
 
-**Labels :** `niveau: intermédiaire` `backend` `frontend` `data` `estimation: 3j`
+**Labels :** `niveau: intermédiaire` `backend` `frontend` `data`
 **Spécifications :** F-03, F-04
 
 **User Story**
@@ -338,7 +336,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-017] Cache des indicateurs et recalcul incrémental
 
-**Labels :** `niveau: avancé` `backend` `base de données` `data` `performance` `estimation: 4j`
+**Labels :** `niveau: avancé` `backend` `base de données` `data` `performance`
 **Spécifications :** Exigences non fonctionnelles
 
 **User Story**
@@ -357,7 +355,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-018] Types TypeScript générés depuis l'OpenAPI + tests front
 
-**Labels :** `niveau: avancé` `frontend` `tests` `devops` `estimation: 3j`
+**Labels :** `niveau: avancé` `frontend` `tests` `devops`
 **Dépend de :** KIN-022
 
 **User Story**
@@ -375,7 +373,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-019] Sécuriser les jetons Strava et supprimer les données
 
-**Labels :** `niveau: avancé` `backend` `strava` `sécurité` `estimation: 3j`
+**Labels :** `niveau: avancé` `backend` `strava` `sécurité`
 **Dépend de :** KIN-012 · **Spécifications :** F-05, F-13, R-08
 
 **User Story**
@@ -394,7 +392,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-020] Synchronisation automatique par webhooks Strava
 
-**Labels :** `niveau: avancé` `backend` `strava` `devops` `estimation: 5j`
+**Labels :** `niveau: avancé` `backend` `strava` `devops`
 **Dépend de :** KIN-013 · **Spécifications :** F-14
 
 **User Story**
@@ -413,7 +411,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-021] « Ma semaine conseillée » : planificateur à règles
 
-**Labels :** `niveau: avancé` `backend` `frontend` `data` `estimation: 5j`
+**Labels :** `niveau: avancé` `backend` `frontend` `data`
 **Dépend de :** KIN-009, KIN-014 · **Spécifications :** F-25, R-02
 
 **User Story**
@@ -432,7 +430,7 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 
 ### [KIN-022] Intégration continue GitHub Actions
 
-**Labels :** `niveau: avancé` `devops` `tests` `estimation: 2j`
+**Labels :** `niveau: avancé` `devops` `tests`
 
 **User Story**
 > En tant que **développeur**, je veux que chaque PR soit vérifiée automatiquement, afin de fusionner sereinement.
